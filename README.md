@@ -13,7 +13,7 @@
 
 ### 👨‍💻 Sobre mim
 
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas (ADS)** e **Administração**.
+- 🎓 Cursando **Administração**.
 - 🦀 Focado em aprender na prática construindo projetos reais com **Rust**, APIs REST e ferramentas de linha de comando (CLI/TUI).
 - 🔧 Gosto de entender como as coisas funcionam por baixo dos panos — de sistemas e infraestrutura até hardware.
 - 📍 Baseado em **Santa Catarina, Brasil**.
@@ -24,8 +24,6 @@
 
 <div align="left">
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
