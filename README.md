@@ -36,9 +36,9 @@
 
 | Projeto | Descrição | Tech |
 | :--- | :--- | :--- |
-| **[Direct Access](https://github.com/SEU_USUARIO/REPO_1)** | App para redirecionamento para outros locais de arquivos baixados. | `Rust` `Tauri` `React` |
-| **[Mini-Sistema](https://github.com/SEU_USUARIO/REPO_2)** | Design de sistema, load balancer, failover e docker. | `Rust` `Docker` `Filas`|
-| **[CLI de arquivos](https://github.com/SEU_USUARIO/REPO_3)** | App de cmd onde posso acessar um computador e fazer o compartilhamento de arquivos (Ex: Local Send). | `Rust` `CLI` |
+| **[Direct Access]** | App para redirecionamento para outros locais de arquivos baixados. | `Rust` `Tauri` `React` |
+| **[Mini-Sistema]** | Design de sistema, load balancer, failover e docker. | `Rust` `Docker` `Filas`|
+| **[CLI de arquivos]** | App de cmd onde posso acessar um computador e fazer o compartilhamento de arquivos (Ex: Local Send). | `Rust` `CLI` |
 
 ---
 
