@@ -4,7 +4,6 @@
 
 **Desenvolvedor em formação**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_LINKEDIN/)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielloch18@gmail.com)
 
 </div>
@@ -21,15 +20,72 @@
 ---
 
 ### 🛠️ Tecnologias e Ferramentas
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-</div>
-
+<img 
+    align="left" 
+    alt="Rust"
+    title="Rust" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/rust/white" 
+/>
+<img 
+    align="left" 
+    alt="Tauri"
+    title="Tauri" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/tauri/24C8DB" 
+/>
+<img 
+    align="left" 
+    alt="Docker"
+    title="Docker" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/docker/2496ED" 
+/>
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="React"
+    title="React" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+<br/>
+<br/>
 ---
 
 ### 🚀 Projetos em Destaque
@@ -37,17 +93,13 @@
 | Projeto | Descrição | Tech |
 | :--- | :--- | :--- |
 | **[Direct Access]** | App para redirecionamento para outros locais de arquivos baixados. | `Rust` `Tauri` `React` |
-| **[Mini-Sistema]** | Design de sistema, load balancer, failover e docker. | `Rust` `Docker` `Filas`|
+| **[Mini-Sistema]** | Design de sistema, load balancer, failover e docker. | `Rust` `Docker` `RabbitMQ`|
 | **[CLI de arquivos]** | App de cmd onde posso acessar um computador e fazer o compartilhamento de arquivos (Ex: Local Send). | `Rust` `CLI` |
 
 ---
 
-### 📊 Estatísticas no GitHub
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=6&theme=tokyonight" alt="Linguagens mais usadas" />
-</div>
+<br/>
+<br/>
 
 <!--
 **Daniel-Code-404/Daniel-Code-404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
