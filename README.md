@@ -1,11 +1,11 @@
 <div align="center">
 
-# Olá! Eu sou o SEU_NOME 👋
+# Olá! Eu sou o Daniel Loch 👋
 
-**Desenvolvedor em formação | Estudante de Análise e Desenvolvimento de Sistemas**
+**Desenvolvedor em formação**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_LINKEDIN/)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL@exemplo.com)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielloch18@gmail.com)
 
 </div>
 
