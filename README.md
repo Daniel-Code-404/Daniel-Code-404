@@ -13,7 +13,7 @@
 ### 👨‍💻 Sobre mim
 
 - 🎓 Cursando **Administração**.
-- 🦀 Linguagem de foco no momento **Rust**: pela segurança, rapidez e controle de memória.
+- 🦀 Linguagem de foco no momento **Rust**: segurança, rapidez e controle de memória.
 - 🛠️ Focado em aprender na prática construindo projetos reais com **Rust**, APIs REST e ferramentas de linha de comando (CLI/TUI).
 - 🔧 Gosto de entender como as coisas funcionam por baixo dos panos — de sistemas e infraestrutura até hardware.
 - 📍 Baseado em **Santa Catarina, Brasil**.
