@@ -36,9 +36,9 @@
 
 | Projeto | Descrição | Tech |
 | :--- | :--- | :--- |
-| **[Nome do Projeto 1](https://github.com/SEU_USUARIO/REPO_1)** | Breve resumo do que o projeto faz em uma linha. | `Rust` `Axum` `SQLite` |
-| **[Nome do Projeto 2](https://github.com/SEU_USUARIO/REPO_2)** | Breve resumo do que o projeto faz em uma linha. | `React` `TypeScript` |
-| **[Nome do Projeto 3](https://github.com/SEU_USUARIO/REPO_3)** | Breve resumo do que o projeto faz em uma linha. | `Rust` `CLI` |
+| **[Direct Access](https://github.com/SEU_USUARIO/REPO_1)** | App para redirecionamento para outros locais de arquivos baixados. | `Rust` `Tauri` `React` |
+| **[Mini-Sistema](https://github.com/SEU_USUARIO/REPO_2)** | Design de sistema, load balancer, failover e docker. | `Rust` `Docker` `Filas`|
+| **[CLI de arquivos](https://github.com/SEU_USUARIO/REPO_3)** | App de cmd onde posso acessar um computador e fazer o compartilhamento de arquivos (Ex: Local Send). | `Rust` `CLI` |
 
 ---
 
